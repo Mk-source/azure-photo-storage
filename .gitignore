@@ -1,0 +1,29 @@
+# Zdjęcia - nie commituj plików binarnych
+photos/originals/*
+photos/thumbnails/*
+photos/processed/*
+!photos/originals/.gitkeep
+!photos/thumbnails/.gitkeep
+!photos/processed/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+
+# Klucze i sekrety
+*.env
+.env.*
+secrets.json
+config.local.json
+
+# System
+.DS_Store
+Thumbs.db
+*.log
